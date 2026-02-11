@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html Form</title>
+</head>
+<body>
+
+    <form action="" method="get">
+        <fieldset>
+            <legend>My First Html Form</legend>
+            <label>Enter Your First Name : </label>
+            <input type="text" placeholder="type name....." required autofocus><br>
+
+            <label>Enter Your Age : </label>
+            <input type="number" value="25" required> <br>
+
+            <label>Date of Birth : </label>
+            <input type="datetime-local" readonly> <br>
+
+            <label>Phone Number : </label>
+            <input type="tel" disabled> <br>
+
+            <label>Choose Your Gender :</label>
+
+            <label> <input type="radio" name="gender"> Male </label>
+            <label> <input type="radio" name="gender"> FeMale </label>
+            <label> <input type="radio" name="gender"> Prefer Not To Say </label>
+
+            <br>
+
+            <label>Select Your Programming Languages : </label>
+            <label> <input type="checkbox"> C </label>
+            <label> <input type="checkbox"> C++ </label>
+            <label> <input type="checkbox"> Java </label>
+            <label> <input type="checkbox"> Python </label>
+            <label> <input type="checkbox"> JavaScript </label>
+            <label> <input type="checkbox"> Rust </label>
+            <label> <input type="checkbox"> GoLang </label>
+
+            <br>
+
+            <label>Choose your file to Upload :</label>
+            <input type="file" multiple>
+
+            <br>
+
+            <label>Enter Your Mail ID : </label>
+            <input type="email" required> <br>
+
+            <label>Select Your Operating System :</label>
+            <select>
+                <option>-- OS --</option>
+                <option>Windows</option>
+                <option>Linux</option>
+                <option>Mac</option>
+            </select>
+
+            <br>
+
+            <input list="browsers">
+            <datalist id="browsers">
+                <option value="Edge">
+                <option value="Firefox">
+                <option value="Chrome">
+                <option value="Opera">
+                <option value="Safari">
+            </datalist>
+            <br>
+            <label>Enter Your FeedBack : </label>
+            <textarea></textarea>
+            <br>
+
+            <label>Enter Password : </label>
+            <input type="password"> <br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </fieldset>
+    </form>
+
+
+    <hr>
+
+    <iframe src="./semantics.html" frameborder="0" width="600px" height="300px"></iframe>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1263.826475274757!2d80.21970402672284!3d12.972436911630934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525d41bdba3d13%3A0xd2e5b196c7ff260a!2sKFC!5e0!3m2!1sen!2sin!4v1770016911436!5m2!1sen!2sin" width="800" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    
+</body>
+
+</html>

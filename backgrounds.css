@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+}
+body{
+    color: #fff;
+    height: 100vh;
+    text-align: center;
+
+
+    background-color: #242424;
+    /* background-image: url(./flower.webp); */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    /* background-image: linear-gradient(to bottom,pink,hotpink,crimson); */
+    /* background-image: radial-gradient(yellow,orange,rgb(255, 94, 0)); */
+    background-image: conic-gradient(skyblue,royalblue,blue,darkblue);
+
+
+}

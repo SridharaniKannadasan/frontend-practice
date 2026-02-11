@@ -1,0 +1,106 @@
+#translate{
+    width: fit-content;
+    background-color: aqua;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 42px;
+}
+#translate:hover{
+    transform: translate(100px, 50px);
+} 
+
+#rotate{
+    width: fit-content;
+    background-color: aqua;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 42px;
+    margin: 100px auto;
+}
+#rotate:hover{
+    transform: rotateX(180deg); 
+    transform: rotateY(75deg); 
+    transform: rotate(90deg);
+}  
+
+#scale{
+    width: fit-content;
+    background-color: aqua;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 42px;
+    margin: 100px auto;
+}
+#scale:hover{
+    transform: scale(1.5,0.6);
+}
+ 
+#skew{
+    width: fit-content;
+    background-color: aqua;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 42px;
+    margin: 100px auto;
+}
+#skew:hover{ 
+     transform: skewX(45deg); 
+     transform: skewY(60deg); 
+     transform: skew(210deg); 
+} 
+transition
+#transition{
+    margin: 100px auto;
+    width: 200px;
+    background-color: teal;
+    color: white;
+    padding: 50px;
+    border-radius: 10px;
+    font-size: 48px;
+
+    transition-property: width;
+    transition-duration: 6s;
+    transition-delay: 0.5s;
+    transition-timing-function: linear;
+
+    transition: transform 8s linear ;
+}
+ #transition:hover{
+    width: 400px;
+
+    transform: rotateX(360deg);
+}
+
+
+Animation
+body{
+    overflow: hidden;
+}
+#truckimg{
+    position: absolute;
+    left: -300px;
+    top: 500px;
+    z-index: -1;
+
+
+    animation-name: movingtruck;
+    animation-duration: 10s;
+    animation-delay: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes movingtruck{
+    from{
+        left: -300px;
+        top: 500px;
+    }
+    to{
+        left: 1400px;
+        top: 500px;
+        transform: scale(1.6);
+    }
+}
